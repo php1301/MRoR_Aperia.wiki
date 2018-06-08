@@ -11,9 +11,9 @@
 |-
 | 4 || Phase 5 + 6 || * Hoàn thành giao diện <br/> <li> Thiết kế giao diện cho module. http://locbh.co.cc/emReport_Theme</li> || Kiểm tra tại http://locbh.co.cc/emReport_Theme không thấy hoạt động. <br/>Hoàng Sơn BrSE. Đã xem phần giao diện tại site demo tuy nhiên phần giao diện không đầy đủ tính năng như giao diện đã test. Thiếu phần admin tool ở footer site(Charlie Beats và March). Kết thúc đào tạo
 |-
-| 5 || Phase 7 + 8 || * Đã hoàn thiện hết các thành phần <br/> <li> Tôi ưu hoá code & theme</li> || Thực hiện đúng, bắt đầu liên lạc PM chạy nước rút giai đoạn hoàn thiện migrating trước 10/06
+| 5 || Phase 7 + 8 || * Đã hoàn thiện hết các thành phần <br/> <li> Tôi ưu hoá code & theme</li> || Thực hiện đúng, bắt đầu liên lạc PM chạy nước rút giai đoạn hoàn thiện việc migrating trước 07/06 - Đã xong
 |- 
-| 6 || Ngày 1/6 || * Phát hành demo 1.0 || Phải đưa link phát hành để Memtor và PM có thể nắm tình hình (Huy)
+| 6 || Ngày 1/6 || * Phát hành demo 1.0 || Phải đưa link phát hành để Mentor và PM có thể nắm tình hình (Huy)
 |-
 | 7 || Ngày 8/6|| * Cập nhật chức năng sửa thông tin aside và chuỗi cloud logistics <br/> <li> Đưa ứng dụng ra mắt các SASS, LESS và thuyết trình - Hoàng Phúc || Đã test trên Aperia. OK
 |-
