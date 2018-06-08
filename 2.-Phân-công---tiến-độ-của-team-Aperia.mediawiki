@@ -1,6 +1,6 @@
 {| class="wikitable sortable mw-collapsible"
 |-
-! STT !! Thời gian (6/5 - 31/5) !! Công việc !! Nhận xét của mentor
+! STT !! Thời gian (6/5 - 10/6) !! Công việc !! Nhận xét của mentor
 |-
 | 1 || Phase 1 || * Xây dựng và thiết lập hệ thống. <br/> <li>Thiết kế mô hình cơ sở dữ liệu.</li> || Thực hiện đúng công việc công tác đi đào tạo như lịch đề ra
 |-
